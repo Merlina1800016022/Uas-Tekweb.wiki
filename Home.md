@@ -1,3 +1,18 @@
+Nama : Merlina
+NIM : 1800016022
+_____________________________________________________________________________________________
+
+Tugas
+
+1. Integrasikan front-end Angular dengan back-end Code Igniter pada aplikasi buku tamu yang telah
+disampaikan dalam meteri kuliah. Tabel-tabel yang digunakan digabung dalam satu database.
+Aplikasi back-end bisa melakukan aksi CRUD pada buku alamat.
+2. Lengkapi aplikasi front-end dengan fungsi Login, jika username dan password sesuai akan masuk
+ke halaman utama, jika tidak sesuai tetap di laman login
+3. Buatlah dokumentasi pengembangan aplikasi tersebut (dilengkapi dengan screenshot aplikasi)
+
+
+
 Langkah-Langkah Membuat Buku Alamat:
 
 1. Membuat project baru Angular dengan menggunakan CMD NodeJs jika menggunakan Windows . Tulislah perintah berikut:
@@ -34,10 +49,4 @@ error : Tanda titik 3  tidak bisa kesamping
 9. Membuat dialog konfirmasi untuk menghapus data
 ![-10](https://user-images.githubusercontent.com/62318698/80265815-0642b080-86c3-11ea-94b2-06388ab82351.PNG))
 
-
-ERORR !!!
-
-Hasil akhir titik 3 ( edit, detail, delete) tidak ada dan tidak bisa menambahkan alamat baru
-
-![eror](https://user-images.githubusercontent.com/62318698/80299229-fe673700-87bc-11ea-970b-e902b76ede75.PNG)
 
